@@ -10,7 +10,7 @@ For better understanding see please directory **hello-vagrant**. You can find th
 
 ## Pros and cons
 
-its just hello world. dont worry about pros and conses :)
+its just hello world. dont worry about pros and cons :)
 
 ## Conclusions
 
