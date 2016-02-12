@@ -15,7 +15,8 @@ If you see **Ansible** first time see please directory **hello-vagrant-ansible**
 
 **Installed**
 
-nothing (because of example simplicity)
+- bento/debian-7.8-i386 virtual machine (yes 32 bit)
+- nothing else (because of example simplicity)
 
 
 
