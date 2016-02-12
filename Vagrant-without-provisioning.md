@@ -10,6 +10,15 @@ Without provisioning you can also have automatization but not so good. You will 
 
 For better understanding see please directory **vagrant-without-ansible-linux**. You can find there just  _Vagrantfile_ and our own script **init.sh** that will do some provisioning.
 
+## Installed
+
+- bento/debian-7.8-i386 virtual machine (yes 32 bit)
+- xfce
+- chromium
+- maven
+- unzip
+
+
 ## Pros and cons
 
 Disadvantage is that your script will not ok in every time and will not suite all operating systems (low generality).
