@@ -6,26 +6,59 @@
 You need after creation virtual machine also install and configure stuffs in your new vm. Provisioning tools can help you. Examples : Chef, Salt, Puppet, **Ansible**.
 Without provisioning you can also have automatization but not so good. You will end up with shell scripts.  
 
+
 ## See
 
-### vagrant-with-
+### Project hello-vagrant-ansible 
 
-If you see **Ansible** first time see please directory **vagrant-with-ansible-linux**. It consist simple example of Vagrant and Ansible integration. You can see there **playbook.yml** and **Vagrantfile**. Playbook does nothing :) because of empty tasks  keyword in playbook.yml.
+If you see **Ansible** first time see please directory **hello-vagrant-ansible**. It consist simple example of Vagrant and Ansible integration. You can see there **playbook.yml** and **Vagrantfile**. Playbook does nothing :) because of empty tasks  keyword in playbook.yml.
 
-Than you can look at simple Ansible project in directory **vagrant-with-ansible-linux**. This project do : 
+**Installed**
 
-.....
+nothing (because of example simplicity)
 
 
-## Installed
+
+### Project vagrant-with-ansible-linux 
+
+Than you can look at simple Ansible project in directory **vagrant-with-ansible-linux**.
+
+
+**Installed**
 
 - bento/debian-7.8-i386 virtual machine (yes 32 bit)
-- xfce
+- xfce (by JamesSmaldon.xfce role)
+- added some apt repositories (just for debian linuxes)
+- maven versions 2 and 3
 - chromium browser
-- maven
 - unzip
 
-Last project is about role usage. Roles are independent Ansible project that increases the reusability of Ansible. See please directory **ansible-galaxy-roles**.
+
+### Project ansible-galaxy-roles
+
+Last project is about role usage. [Roles](http://www.azavea.com/blogs/labs/2014/10/creating-ansible-roles-from-scratch-part-1/) are independent Ansible project that increases the reusability of Ansible. See please directory **ansible-galaxy-roles**.
+
+**Installed**
+
+- xfce (by role peterszatmary.xfce)
+- java 1.8 (by role tunght13488.java) 
+- gradle (by role MagneDavidsen.gradle)
+- jenkins (by role binarytemple.jenkins)
+- maven 3 (by role jgoodall.maven3)
+
+**Preparation**
+
+You need to run at first on your local
+
+`
+$ ansible-galaxy install peterszatmary.xfce
+$ ansible-galaxy install tunght13488.java
+$ ansible-galaxy install MagneDavidsen.gradle
+$ ansible-galaxy install binarytemple.jenkins
+$ ansible-galaxy install jgoodall.maven3
+`
+
+This downloads all roles to your local. It is a standard way how to use roles.
 
 
 ## Pros and cons
