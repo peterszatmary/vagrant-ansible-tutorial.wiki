@@ -33,7 +33,7 @@ And if you have already your own scripts you feel that you did just small change
 - good ability to distribution (becaues of Vagrant)
 
 
-Advantage that you ave already with Vagrant is good ability to distribute your solution. You have just Vagrantfile and one or more scripts. Better than have big iso file without Vagrant that was created in most cases manually.
+Advantage that you have already with Vagrant is good ability to distribute your solution. You have just Vagrantfile and one or more scripts. Better than have big iso file without Vagrant that was created in most cases manually.
 
 ## Conclusions
 
