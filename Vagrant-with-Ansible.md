@@ -8,11 +8,22 @@ Without provisioning you can also have automatization but not so good. You will 
 
 ## See
 
+### vagrant-with-
+
 If you see **Ansible** first time see please directory **vagrant-with-ansible-linux**. It consist simple example of Vagrant and Ansible integration. You can see there **playbook.yml** and **Vagrantfile**. Playbook does nothing :) because of empty tasks  keyword in playbook.yml.
 
 Than you can look at simple Ansible project in directory **vagrant-with-ansible-linux**. This project do : 
 
 .....
+
+
+## Installed
+
+- bento/debian-7.8-i386 virtual machine (yes 32 bit)
+- xfce
+- chromium browser
+- maven
+- unzip
 
 Last project is about role usage. Roles are independent Ansible project that increases the reusability of Ansible. See please directory **ansible-galaxy-roles**.
 
