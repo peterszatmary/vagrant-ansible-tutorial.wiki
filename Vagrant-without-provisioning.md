@@ -14,9 +14,10 @@ For better understanding see please directory **vagrant-without-ansible-linux**.
 
 - bento/debian-7.8-i386 virtual machine (yes 32 bit)
 - xfce
-- chromium
-- maven
+- virtualbox-guest-*
 - unzip
+- maven 3.3.9
+- chromium browser
 
 
 ## Pros and cons
