@@ -50,13 +50,11 @@ Last project is about role usage. [Roles](http://www.azavea.com/blogs/labs/2014/
 
 You need to run at first on your local
 
-`
-$ ansible-galaxy install peterszatmary.xfce
-$ ansible-galaxy install tunght13488.java
-$ ansible-galaxy install MagneDavidsen.gradle
-$ ansible-galaxy install binarytemple.jenkins
-$ ansible-galaxy install jgoodall.maven3
-`
+_- ansible-galaxy install peterszatmary.xfce_
+_- ansible-galaxy install tunght13488.java_
+_- ansible-galaxy install MagneDavidsen.gradle_
+_- ansible-galaxy install binarytemple.jenkins_
+_- ansible-galaxy install jgoodall.maven3_
 
 This downloads all roles to your local. It is a standard way how to use roles.
 
