@@ -37,4 +37,4 @@ Advantage that you have already with Vagrant is good ability to distribute your 
 
 ## Conclusions
 
-Better than just use Vagrant and scripts is using some provisioning tool like for example Ansible.
+Better than just use Vagrant and scripts is using some provisioning tool like for example Ansible. Without provisioning tool you will end up with scripts or your vagrant file will consist all provisioning. It is not proper way.
