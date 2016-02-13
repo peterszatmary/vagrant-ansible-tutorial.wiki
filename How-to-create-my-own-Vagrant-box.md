@@ -5,7 +5,7 @@ If you want own box with own linux that is not in box [repository](https://atlas
 ## What is box ##
 
 
-Box consist your os and few additional software at least :
+Box consist your virtual machine and few additional software at least :
 
 - Package manager
 - SSH
