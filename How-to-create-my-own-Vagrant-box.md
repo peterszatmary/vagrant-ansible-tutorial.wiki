@@ -159,16 +159,3 @@ Do you have template ? If you say no, GUI creates for you basic Packet project w
 }
 ```
 
-I changed **ssh_wait_timeout**, **iso_checksum**, **iso_checksum_type**, **iso_url**.
-
-
-![creating-vagrant-box-2.png](https://bitbucket.org/repo/568LqB/images/3661846849-creating-vagrant-box-2.png)
-
-3. ...
-
-![creating-vagrant-box-3.png](https://bitbucket.org/repo/568LqB/images/4219769977-creating-vagrant-box-3.png)
-
-3. ...
-
-
-![creating-vagrant-box-5.png](https://bitbucket.org/repo/568LqB/images/695787332-creating-vagrant-box-5.png)
