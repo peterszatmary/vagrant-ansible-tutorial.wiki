@@ -2,11 +2,11 @@
 
 Bold are these commands that are ok to start with.
 
-     halt            stops the vagrant machine
+     **halt            stops the vagrant machine
      destroy         stops and deletes all traces of the vagrant machine
      provision       provisions the vagrant machine
      ssh             connects to machine via SSH
-     up              starts and provisions the vagrant environment
+     up              starts and provisions the vagrant environment**
 
 
      box             manages boxes: installation, removal, etc.
