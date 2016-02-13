@@ -42,7 +42,6 @@ Do you have template ? If you say no, GUI creates for you basic Packet project w
 
 
 ```
-#!java
 
 {
     "push": {
