@@ -28,7 +28,7 @@ In addition to this, each provider may require additional software.
 
 1. install [Packer](https://packer.io/) 
 2. Go to https://atlas.hashicorp.com/ create new account and log in
-3. Go to **Build Vagrant boxes with Packer and Atlas** 
+3. Go to **Build Vagrant boxes with Packer and Atlas** and follow the straightforward guide.  
 
 
 
