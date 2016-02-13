@@ -4,7 +4,7 @@
 
 **Vagrant** is virtual machine management tool. But for your automatization you need more than just Vagrant.
 You need after creation virtual machine also install and configure stuffs in your new vm. Provisioning tools can help you. Examples : Chef, Salt, Puppet, **Ansible**.
-Without provisioning you can also have automatization but not so good. You will end up with shell scripts.  
+Without provisioning you can also have automatization but not so good. You will end up with well known shell scripts. And this is not what you need.  
 
 ## See
 
