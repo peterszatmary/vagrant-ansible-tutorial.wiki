@@ -1,11 +1,15 @@
 # Vagrant commands
 
+You can start with :
+
      halt            stops the vagrant machine
      destroy         stops and deletes all traces of the vagrant machine
      provision       provisions the vagrant machine
      ssh             connects to machine via SSH
      up              starts and provisions the vagrant environment**
 
+
+Rest of Vagrant commands are :
 
      box             manages boxes: installation, removal, etc.
      connect         connect to a remotely shared Vagrant environment
