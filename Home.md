@@ -8,4 +8,5 @@ Wiki will tell you about :
   - Hello world Ansible
   - Vagrant + Ansible
   - Vagrant + Ansible roles
+  - [How to create my own Vagrant box](https://github.com/peterszatmary/vagrant-ansible-tutorial/wiki/How-to-create-my-own-Vagrant-box)
 
