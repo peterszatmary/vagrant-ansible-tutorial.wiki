@@ -10,6 +10,7 @@ Ansible gives you ability to create general script for automatic provision. That
 - dont use specific modules at all, try to find out more general ones.
 - dont write specific shell scripts
 - think, is software specific to operating system ? If yes try to find out if package module can deal with it. If not you need to find other solution.
+- in some cases [ignore_errors](http://docs.ansible.com/ansible/playbooks_error_handling.html) module can really help. But be carefull when and how you use it. 
 
 
 How you can see more general Ansible scripts need more time to create it. Obviously.
