@@ -1,14 +1,18 @@
 # Little talk about generality
 
-Ansible gives you ability to create general script for automatic provision. That means you can write one Ansible script for more than just one specific operating system. That really good.But the question is that for how many operating system is Ansible script suitable ? How can I write more general Ansible scripts ?
+Ansible gives you ability to create general script for automatic provision. That means you can write one Ansible script for more than just one specific operating system. Thats really good. But the question is, for how many operating system is Ansible script suitable ? How can I write more general Ansible scripts ?
 
 
 ## Best practises for more general Ansible provisioning
 
-- use just more general Ansible roles
-- use package module instead of specific modules for installing software
+- use more general [Ansible roles](https://galaxy.ansible.com/list#/roles?page=1&page_size=10)
+- use [package module](http://docs.ansible.com/ansible/package_module.html) instead of specific modules for installing software (since Ansible 2.0)
 - dont use specific modules at all, try to find out more general ones.
 - dont write specific shell scripts
+- think, is software specific to operating system ? If yes try to find out if package module can deal with it. If not you need to find other solution.
+
+
+How can you see more general Ansible scripts need more time to create it. Obviously.
 
 
 ## Project ansible-galaxy-roles
