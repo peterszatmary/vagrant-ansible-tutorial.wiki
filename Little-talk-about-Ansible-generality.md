@@ -1,6 +1,6 @@
 # Little talk about generality
 
-Ansible gives you ability to create general script for automatic provision. That means you can write one Ansible script for more than just one specific operating system. Thats really good. But the question is, for how many operating system is Ansible script suitable ? How can I write more general Ansible scripts ?
+Ansible gives you ability to create general script for automatic provisioning. That means you can write one Ansible script for more than just one specific operating system. Thats really good. But the question is, for how many operating system is Ansible script suitable ? How can I write more general Ansible scripts ?
 
 
 ## Best practises for more general Ansible provisioning
