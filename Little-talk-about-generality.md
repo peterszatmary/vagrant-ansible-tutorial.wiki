@@ -1,0 +1,1 @@
+# Little talk about generality
