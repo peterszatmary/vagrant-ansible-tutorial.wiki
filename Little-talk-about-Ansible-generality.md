@@ -27,6 +27,6 @@ You can see usage of **apt_repository** module. Module [apt_repository](http://d
 
 ## Project vagrant-without-ansible-linux
 
-You can see init.sh. In best case you will have shell script that will be ok for group of opering systems. In this case the script is ok for Debian linuxes because of apt usage.
+You can see init.sh. In best case you will have shell script that will be ok for group of operating systems. In this case the script is ok for Debian linuxes because of apt usage.
 
 
