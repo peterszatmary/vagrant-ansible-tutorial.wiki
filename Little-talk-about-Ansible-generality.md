@@ -12,7 +12,7 @@ Ansible gives you ability to create general script for automatic provision. That
 - think, is software specific to operating system ? If yes try to find out if package module can deal with it. If not you need to find other solution.
 
 
-How can you see more general Ansible scripts need more time to create it. Obviously.
+How you can see more general Ansible scripts need more time to create it. Obviously.
 
 
 ## Project ansible-galaxy-roles
