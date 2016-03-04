@@ -7,6 +7,7 @@ You can start with :
      provision       provisions the vagrant machine
      ssh             connects to machine via SSH
      up              starts and provisions the vagrant environment**
+     init            initializes a new Vagrant environment by creating a Vagrantfile
 
 
 Rest of Vagrant commands are :
@@ -15,7 +16,6 @@ Rest of Vagrant commands are :
      connect         connect to a remotely shared Vagrant environment
      global-status   outputs status Vagrant environments for this user
      help            shows the help for a subcommand
-     init            initializes a new Vagrant environment by creating a Vagrantfile
      login           log in to HashiCorp's Atlas
      package         packages a running vagrant environment into a box
      plugin          manages plugins: install, uninstall, update, etc.
